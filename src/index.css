@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+/* Brand tokens, available to Tailwind utilities and plain CSS alike. */
+@theme {
+  --color-ink: #f5f3ff;
+  --color-ink-2: rgba(235, 231, 255, 0.72);
+  --color-ink-3: rgba(220, 215, 255, 0.48);
+  --color-night: #0b0928;
+  --color-deep: #171044;
+  --color-violet: #24185c;
+  --color-accent: #8b83ff;
+  --color-ice: #7edbff;
+  --color-pink: #e7a7ff;
+  --color-pos: #72e5b2;
+  --color-risk: #ff8fad;
+  --font-sans: "Inter Tight Variable", "Inter Tight", system-ui, sans-serif;
+  --font-serif: "Instrument Serif", Georgia, serif;
+  --font-mono: "Fira Code Variable", "Fira Code", ui-monospace, monospace;
+}
